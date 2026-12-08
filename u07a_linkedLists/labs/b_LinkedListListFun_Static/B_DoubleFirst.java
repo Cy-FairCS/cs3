@@ -15,11 +15,11 @@ public class B_DoubleFirst
                    new ListNode("over",null))))))));
 
       out.print("                  Original list values:  "); 
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();
-      ListFun_Static.doubleFirst(z);     
+      LLFun_Static.doubleFirst(z);     
       out.print("          After calling doubleFirst(z):  ");                   
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println(); 
    }
 }

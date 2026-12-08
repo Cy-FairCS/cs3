@@ -15,12 +15,12 @@ public class C_DoubleLast
                    new ListNode("over",null))))))));
                   
       out.print("                  Original list values:  "); 
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();
       
-      ListFun_Static.doubleLast(z);      
+      LLFun_Static.doubleLast(z);      
       out.print("           After calling doubleLast(z):  ");                   
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();          
    }
 }

@@ -15,13 +15,13 @@ public class A_NodeCount
                    new ListNode("over",null))))))));
                   
       out.print("                  Original list values:  "); 
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();
       
       out.printf("%50s = %d%n","num nodes", ListFun_Static.nodeCount(z));
 
       out.print("            After calling nodeCount(z):  "); 
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();   
    }
 }

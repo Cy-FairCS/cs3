@@ -19,38 +19,38 @@ public class LLFun_Static_Runner
       out.println("Lab15b Test Code\n\n");   
       
       out.print("                  Original list values:  "); 
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();
       
-      out.printf("%50s = %d%n","num nodes", ListFun_Static.nodeCount(z));
+      out.printf("%50s = %d%n","num nodes", LLFun_Static.nodeCount(z));
 
       out.print("            After calling nodeCount(z):  "); 
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();    
 
-      ListFun_Static.doubleFirst(z);     
+      LLFun_Static.doubleFirst(z);     
       out.print("          After calling doubleFirst(z):  ");                   
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println(); 
 
-      ListFun_Static.doubleLast(z);      
+      LLFun_Static.doubleLast(z);      
       out.print("           After calling doubleLast(z):  ");                   
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();          
 
-      ListFun_Static.skipEveryOther(z);     
+      LLFun_Static.skipEveryOther(z);     
       out.print("       After calling skipEveryOther(z):  ");                   
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();       
       
-      ListFun_Static.removeEveryXthNode(z,2);     
+      LLFun_Static.removeEveryXthNode(z,2);     
       out.print(" After calling removeEveryXthNode(z,2):  ");             
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();       
       
-      ListFun_Static.setEveryXthNode(z,2,"one");     
+      LLFun_Static.setEveryXthNode(z,2,"one");     
       out.print("After calling setEveryXthNode(z,2,one):  ");                            
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();          
    }
 }

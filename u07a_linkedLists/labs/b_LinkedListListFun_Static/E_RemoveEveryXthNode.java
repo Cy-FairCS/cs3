@@ -17,15 +17,15 @@ public class E_RemoveEveryXthNode
                    new ListNode("over",null))))))));
                         
       out.print("                  Original list values:  "); 
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();
-      ListFun_Static.removeEveryXthNode(z,3);     
+      LLFun_Static.removeEveryXthNode(z,3);     
       out.print(" After calling removeEveryXthNode(z,3):  ");             
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();       
-      ListFun_Static.removeEveryXthNode(z,2);     
+      LLFun_Static.removeEveryXthNode(z,2);     
       out.print(" After calling removeEveryXthNode(z,2):  ");             
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println(); 
    }
 }

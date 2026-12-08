@@ -15,15 +15,15 @@ public class F_SetEveryXthNode
                    new ListNode("over",null))))))));
                        
       out.print("                      Original list values:  "); 
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();
-      ListFun_Static.setEveryXthNode(z, 2, "one");     
+      LLFun_Static.setEveryXthNode(z, 2, "one");     
       out.print("After calling setEveryXthNode(z, 2, \"one\"):  ");                            
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();          
-      ListFun_Static.setEveryXthNode(z, 1, 2.5);     
+      LLFun_Static.setEveryXthNode(z, 1, 2.5);     
       out.print("  After calling setEveryXthNode(z, 1, 2.5):  ");                            
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();  
    }
 }

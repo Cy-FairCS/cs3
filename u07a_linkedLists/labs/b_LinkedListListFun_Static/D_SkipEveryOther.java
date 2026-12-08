@@ -15,18 +15,18 @@ public class D_SkipEveryOther
                    new ListNode("over",null))))))));
                   
       out.print("                                      Original list values:  "); 
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();
-      ListFun_Static.skipEveryOther(z);     
+      LLFun_Static.skipEveryOther(z);     
       out.print("       After calling skipEveryOther(z) with an even length:  ");                   
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();
       out.print("           Removing the first element makes the length odd:  ");
       z = z.getNext();
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
       out.println();
-      ListFun_Static.skipEveryOther(z);     
+      LLFun_Static.skipEveryOther(z);     
       out.print("        After calling skipEveryOther(z) with an odd length:  ");                   
-      ListFun_Static.print(z);
+      LLFun_Static.print(z);
    }
 }
